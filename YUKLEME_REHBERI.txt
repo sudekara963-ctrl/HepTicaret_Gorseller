@@ -1,0 +1,10 @@
+HEPTICARET GITHUB GORSELLERI
+GitHub: https://github.com/sudekara963-ctrl/HepTicaret_Gorseller
+Bu ZIP içindeki 'urunler' klasorunun ICERIGINI ayni klasor yapisiyla GitHub deposuna yukleyin.
+GitHub web arayuzunde zip dosyasinin kendisini degil, cikarilmis JPG dosyalarini yukleyin.
+Raw link yapisi:
+https://raw.githubusercontent.com/sudekara963-ctrl/HepTicaret_Gorseller/main/urunler/P01/P01_foto_01.jpg
+
+DIKKAT: Bu dosyadaki P01-P14 kodlari fotograf gruplaridir.
+Model eslestirmeleri tam teyit edilmeden P kodlarini model adlari gibi kullanmayin.
+Yuklemeden sonra dosyalarin GitHub'da gorundugunu ve raw adreslerinin acildigini kontrol edin.
